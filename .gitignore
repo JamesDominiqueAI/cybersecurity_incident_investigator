@@ -1,0 +1,79 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# -----------------------------
+# uv / tooling
+# -----------------------------
+.uv-cache/
+
+# -----------------------------
+# OS / Editor
+# -----------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+
+# -----------------------------
+# Databases (CRITICAL)
+# -----------------------------
+*.db
+*.sqlite3
+
+# Your specific DB file
+security_logs.db
+
+# -----------------------------
+# Large / binary files (HF BLOCKS THESE)
+# -----------------------------
+*.pdf
+*.zip
+*.exe
+*.bin
+*.tar
+*.gz
+
+# Your specific files
+architecture.pdf
+
+# -----------------------------
+# Secrets / credentials
+# -----------------------------
+.env
+.env.*
+*.key
+*.pem
+
+# -----------------------------
+# Testing / temp
+# -----------------------------
+tests/__pycache__/
+*.tmp
+temp/
+
+# -----------------------------
+# Build / dist
+# -----------------------------
+build/
+dist/
+*.egg-info/
+
+# -----------------------------
+# Hugging Face specific (optional)
+# -----------------------------
+.cache/
